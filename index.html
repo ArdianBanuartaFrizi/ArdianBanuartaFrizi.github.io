@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Portofolio pribadi Banuarta — UI/UX Designer &amp; Web Developer. Menampilkan riwayat pendidikan, pengalaman organisasi, skill, projek, desain, dan sosial media.">
+  <meta name="theme-color" content="#f8f7f4">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <title>Banuarta — Portofolio UI/UX</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111827'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='%23ffffff'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand" aria-label="Kembali ke beranda Banuarta">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>Banuarta</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+          <a href="#beranda" class="nav-link active">Beranda</a>
+          <a href="#pendidikan" class="nav-link">Pendidikan</a>
+          <a href="#organisasi" class="nav-link">Organisasi</a>
+          <a href="#skill" class="nav-link">Skill</a>
+          <a href="#projek" class="nav-link">Projek</a>
+          <a href="#desain" class="nav-link">Desain</a>
+          <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn theme-toggle" aria-label="Ganti mode terang atau gelap" title="Ganti tema">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-open" aria-label="Buka menu navigasi" aria-controls="mobile-drawer" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Menu navigasi seluler" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <div class="brand"><span class="brand-mark">B</span><span>Menu</span></div>
+      <button type="button" class="icon-btn" id="mobile-menu-close" aria-label="Tutup menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-list">
+        <a href="#beranda" class="mobile-nav-link"><span>Beranda</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a href="#pendidikan" class="mobile-nav-link"><span>Pendidikan</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a href="#organisasi" class="mobile-nav-link"><span>Organisasi</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a href="#skill" class="mobile-nav-link"><span>Skill</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a href="#projek" class="mobile-nav-link"><span>Projek</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a href="#desain" class="mobile-nav-link"><span>Desain</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a href="#kontak" class="mobile-nav-link"><span>Kontak</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+    </nav>
+    <div class="mobile-drawer-footer"><strong>Banuarta</strong><br>Semarang, Indonesia</div>
+  </aside>
+  <main id="main-content">
+    <section class="hero" id="beranda">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="status-badge"><span class="status-dot" aria-hidden="true"></span><span>Terbuka untuk Kolaborasi &amp; Magang</span></div>
+            <div>
+              <p class="hero-greeting">Halo, selamat datang — saya</p>
+              <h1 class="hero-name">Banuarta</h1>
+              <p class="hero-role">UI/UX Designer &amp; Web Developer</p>
+            </div>
+            <p class="hero-bio">Fresh Graduate Teknik Elektro yang berfokus pada perancangan antarmuka (UI/UX), pengembangan web responsif, dan sistem desain modern. Senang mengubah ide kompleks menjadi produk digital yang rapi, cepat, dan mudah dipahami.</p>
+            <div class="hero-actions">
+              <a href="#projek" class="btn btn-primary"><span>Lihat Portofolio</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+              <a href="#kontak" class="btn btn-secondary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>Hubungi Saya</span></a>
+            </div>
+            <div class="hero-socials" aria-label="Tautan sosial media cepat">
+                <a href="https://www.instagram.com/banuarta.fn/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+                <a href="https://www.linkedin.com/in/ardianbanuartafrizi" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg><span>LinkedIn</span></a>
+                <a href="https://github.com/ArdianBanuartaFrizi" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.5 1.4-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-6 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg><span>GitHub</span></a>
+                <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Dribbble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.56 3.69c4.2 5.2 6.8 9.9 8.2 16.5M3.6 11.4c5.8.1 10.6-1 15.1-4.8M20.9 14.1c-4.7-1.1-9.4.3-13.5 5.1"/></svg><span>Dribbble</span></a>
+            </div>
+          </div>
+          <div class="hero-visual reveal is-visible">
+            <div class="hero-stat-card hero-stat-card--top" aria-hidden="true">
+              <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></div>
+              <div><div class="stat-value">5+ Thn</div><div class="stat-label">Eksplorasi UI/UX</div></div>
+            </div>
+            <div class="portrait-frame">
+              <img src="assets/img/profile-placeholder.jpg" alt="Foto profil Banuarta" width="420" height="525" loading="eager" decoding="async">
+            </div>
+            <div class="hero-stat-card hero-stat-card--bottom" aria-hidden="true">
+              <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+              <div><div class="stat-value">15+</div><div class="stat-label">Projek &amp; Desain</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="overview-strip reveal">
+            <div class="overview-card"><div class="overview-num">3.81</div><div class="overview-desc">IPK</div></div>
+            <div class="overview-card"><div class="overview-num">15+</div><div class="overview-desc">Projek &amp; Desain</div></div>
+            <div class="overview-card"><div class="overview-num">2</div><div class="overview-desc">Pengalaman Organisasi</div></div>
+            <div class="overview-card"><div class="overview-num">100%</div><div class="overview-desc">Responsif Multi-Perangkat</div></div>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt" id="pendidikan">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 · Riwayat Pendidikan</span>
+          <h2 class="section-title">Perjalanan Akademik</h2>
+          <p class="section-subtitle">Latar belakang pendidikan formal yang membentuk fondasi teknis dan cara berpikir desain saya.</p>
+        </div>
+        <div class="timeline">
+            <article class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="edu-card">
+                <div class="edu-top">
+                  <div>
+                    <h3 class="edu-school">Universitas Negeri Semarang</h3>
+                    <p class="edu-degree">S1 Teknik Elektro</p>
+                  </div>
+                  <span class="edu-period">2022 — 2026</span>
+                </div>
+                <p class="edu-desc">Fokus studi pada NGONTEN banyak yang nuduh gw malesan BANGSAT.</p>
+                <div class="edu-meta"><span>📍 Semarang, Jawa Tengah</span><span>★ IPK 3.81 / 4.00</span></div>
+              </div>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="edu-card">
+                <div class="edu-top">
+                  <div>
+                    <h3 class="edu-school">SMA Negeri 1 Kesesi</h3>
+                    <p class="edu-degree">Jurusan Matematika &amp; Ilmu Pengetahuan Alam (MIPA)</p>
+                  </div>
+                  <span class="edu-period">2019 — 2022</span>
+                </div>
+                <p class="edu-desc">Aktif mengembangkan minat di bidang desain grafis, fotografi, dan pembuatan website statis.</p>
+                <div class="edu-meta"><span>📍 Kab. Pekalongan, Jawa Tengah</span><span>★ Lulusan Terbaik Dari Belakang</span></div>
+              </div>
+            </article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="organisasi">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 · Pengalaman Organisasi</span>
+          <h2 class="section-title">Kepemimpinan &amp; Kolaborasi</h2>
+          <p class="section-subtitle">Peran aktif saya dalam himpunan, komunitas, dan kepanitiaan kampus untuk mengasah komunikasi serta eksekusi tim.</p>
+        </div>
+        <div class="org-grid">
+            <article class="org-card reveal">
+              <div class="org-header">
+                <div class="org-badge-icon" aria-hidden="true">HMTE</div>
+                <span class="org-period">2024 — Sekarang</span>
+              </div>
+              <div>
+                <h3 class="org-role">Presiden Mahasiswa 2010</h3>
+                <p class="org-name">Mahasiswa Teknik Elektro Kontol</p>
+              </div>
+              <ul class="org-points"><li>Memimpin tim berisi 10 desainer &amp; videografer untuk mengelola identitas visual organisasi.</li><li>Merancang sistem desain konten Instagram yang meningkatkan engagement sebesar 42%.</li><li>Mengoordinasikan materi publikasi untuk 6 seminar &amp; workshop teknologi tingkat kampus.</li></ul>
+              <div class="org-tags"><span class="tag">Kepemimpinan</span><span class="tag">Branding</span><span class="tag">UI/UX</span></div>
+            </article>
+            <article class="org-card reveal">
+              <div class="org-header">
+                <div class="org-badge-icon" aria-hidden="true">GDSC</div>
+                <span class="org-period">2024 — 2025</span>
+              </div>
+              <div>
+                <h3 class="org-role">UI/UX Design Lead</h3>
+                <p class="org-name">Komunitas Pengembang Mahasiswa Kampus</p>
+              </div>
+              <ul class="org-points"><li>Membawakan sesi hands-on Figma, wireframing, dan prototyping untuk 80+ peserta.</li><li>Menjadi mentor tim hackathon dalam penyusunan desain antarmuka aplikasi mobile.</li><li>Menyusun panduan desain aksesibilitas (kontras warna &amp; tipografi responsif).</li></ul>
+              <div class="org-tags"><span class="tag">Mentoring</span><span class="tag">Figma</span><span class="tag">Workshop</span></div>
+            </article>
+            <article class="org-card reveal">
+              <div class="org-header">
+                <div class="org-badge-icon" aria-hidden="true">FEST</div>
+                <span class="org-period">2023 — 2024</span>
+              </div>
+              <div>
+                <h3 class="org-role">Koordinator Desain &amp; Website Event</h3>
+                <p class="org-name">Festival Teknologi &amp; Kreatif Mahasiswa</p>
+              </div>
+              <ul class="org-points"><li>Membangun landing page informasi acara dan pendaftaran peserta yang ramah perangkat mobile.</li><li>Mendesain poster utama, lanyard, sertifikat digital, serta feed promosi acara.</li></ul>
+              <div class="org-tags"><span class="tag">Web Design</span><span class="tag">Event</span><span class="tag">Visual Identity</span></div>
+            </article>
+            <article class="org-card reveal">
+              <div class="org-header">
+                <div class="org-badge-icon" aria-hidden="true">BEM</div>
+                <span class="org-period">2023 — 2024</span>
+              </div>
+              <div>
+                <h3 class="org-role">Staf Publikasi &amp; Dokumentasi</h3>
+                <p class="org-name">Badan Eksekutif Mahasiswa Fakultas</p>
+              </div>
+              <ul class="org-points"><li>Mengelola dokumentasi visual kegiatan mahasiswa dan infografis informasi akademik.</li><li>Berhasil mempercepat alur revisi desain melalui template komponen yang terstandar.</li></ul>
+              <div class="org-tags"><span class="tag">Komunikasi</span><span class="tag">Infografis</span><span class="tag">Kolaborasi</span></div>
+            </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt" id="skill">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-kicker">03 · Keahlian &amp; Tools</span>
+            <h2 class="section-title">Skill yang Saya Miliki</h2>
+            <p class="section-subtitle">Kombinasi antara desain UI/UX, pengembangan front-end responsif, serta fondasi back-end dan kolaborasi.</p>
+          </div>
+        </div>
+        <div class="filter-bar reveal" id="skills-filter" role="group" aria-label="Filter kategori skill">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Semua</button>
+            <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">UI/UX &amp; Desain</button>
+            <button type="button" class="filter-btn" data-filter="frontend" aria-pressed="false">Front-end</button>
+            <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false">Back-end &amp; Tools</button>
+            <button type="button" class="filter-btn" data-filter="soft" aria-pressed="false">Soft Skills</button>
+        </div>
+        <div class="skills-grid">
+            <article class="skill-card reveal" data-category="design">
+              <div class="skill-top">
+                <div class="skill-identity">
+                  <div class="skill-icon" aria-hidden="true">FG</div>
+                  <div>
+                    <h3 class="skill-name">Figma &amp; Prototyping</h3>
+                    <span class="skill-cat">UI/UX &amp; Desain</span>
+                  </div>
+                </div>
+                <span class="skill-percent">94%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100" aria-label="Tingkat keahlian Figma &amp; Prototyping">
+                <div class="skill-fill" data-level="94"></div>
+              </div>
+              <p class="skill-desc">Auto-layout, komponen interaktif, design system, dan wireframe.</p>
+            </article>
+            <article class="skill-card reveal" data-category="design">
+              <div class="skill-top">
+                <div class="skill-identity">
+                  <div class="skill-icon" aria-hidden="true">UX</div>
+                  <div>
+                    <h3 class="skill-name">UX Research &amp; Flow</h3>
+                    <span class="skill-cat">UI/UX &amp; Desain</span>
+                  </div>
+                </div>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Tingkat keahlian UX Research &amp; Flow">
+                <div class="skill-fill" data-level="88"></div>
+              </div>
+              <p class="skill-desc">User persona, journey mapping, information architecture, dan usability testing.</p>
+            </article>
+            <article class="skill-card reveal" data-category="design">
+              <div class="skill-top">
+                <div class="skill-identity">
+                  <div class="skill-icon" aria-hidden="true">GR</div>
+                  <div>
+                    <h3 class="skill-name">Desain Grafis &amp; Branding</h3>
+                    <span class="skill-cat">UI/UX &amp; Desain</span>
+                  </div>
+                </div>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Tingkat keahlian Desain Grafis &amp; Branding">
+                <div class="skill-fill" data-level="85"></div>
+              </div>
+              <p class="skill-desc">Identitas visual, tipografi editorial, poster, dan konten media sosial.</p>
+            </article>
+            <article class="skill-card reveal" data-category="frontend">
+              <div class="skill-top">
+                <div class="skill-identity">
+                  <div class="skill-icon" aria-hidden="true">HT</div>
+                  <div>
+                    <h3 class="skill-name">HTML5 &amp; CSS3 Modern</h3>
+                    <span class="skill-cat">Front-end</span>
+                  </div>
+                </div>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Tingkat keahlian HTML5 &amp; CSS3 Modern">
+                <div class="skill-fill" data-level="92"></div>
+              </div>
+              <p class="skill-desc">Flexbox, CSS Grid, responsive layout, dark mode, dan aksesibilitas.</p>
+            </article>
+            <article class="skill-card reveal" data-category="frontend">
+              <div class="skill-top">
+                <div class="skill-identity">
+                  <div class="skill-icon" aria-hidden="true">JS</div>
+                  <div>
+                    <h3 class="skill-name">JavaScript (ES6+)</h3>
+                    <span class="skill-cat">Front-end</span>
+                  </div>
+                </div>
+                <span class="skill-percent">84%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100" aria-label="Tingkat keahlian JavaScript (ES6+)">
+                <div class="skill-fill" data-level="84"></div>
+              </div>
+              <p class="skill-desc">DOM manipulation, animasi interaktif ringan, validasi form, dan Fetch API.</p>
+            </article>
+            <article class="skill-card reveal" data-category="frontend">
+              <div class="skill-top">
+                <div class="skill-identity">
+                  <div class="skill-icon" aria-hidden="true">TW</div>
+                  <div>
+                    <h3 class="skill-name">Tailwind &amp; Bootstrap</h3>
+                    <span class="skill-cat">Front-end</span>
+                  </div>
+                </div>
+                <span class="skill-percent">86%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="Tingkat keahlian Tailwind &amp; Bootstrap">
+                <div class="skill-fill" data-level="86"></div>
+              </div>
+              <p class="skill-desc">Pengembangan antarmuka cepat dengan utility-first &amp; komponen responsif.</p>
+            </article>
+            <article class="skill-card reveal" data-category="backend">
+              <div class="skill-top">
+                <div class="skill-identity">
+                  <div class="skill-icon" aria-hidden="true">PH</div>
+                  <div>
+                    <h3 class="skill-name">PHP &amp; MySQL</h3>
+                    <span class="skill-cat">Back-end &amp; Tools</span>
+                  </div>
+                </div>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Tingkat keahlian PHP &amp; MySQL">
+                <div class="skill-fill" data-level="80"></div>
+              </div>
+              <p class="skill-desc">Struktur template dinamis, CRUD, autentikasi dasar, dan relasi database.</p>
+            </article>
+            <article class="skill-card reveal" data-category="backend">
+              <div class="skill-top">
+                <div class="skill-identity">
+                  <div class="skill-icon" aria-hidden="true">GT</div>
+                  <div>
+                    <h3 class="skill-name">Git &amp; GitHub</h3>
+                    <span class="skill-cat">Back-end &amp; Tools</span>
+                  </div>
+                </div>
+                <span class="skill-percent">83%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-valuenow="83" aria-valuemin="0" aria-valuemax="100" aria-label="Tingkat keahlian Git &amp; GitHub">
+                <div class="skill-fill" data-level="83"></div>
+              </div>
+              <p class="skill-desc">Version control, kolaborasi tim melalui branch, dan pull request.</p>
+            </article>
+            <article class="skill-card reveal" data-category="soft">
+              <div class="skill-top">
+                <div class="skill-identity">
+                  <div class="skill-icon" aria-hidden="true">TM</div>
+                  <div>
+                    <h3 class="skill-name">Komunikasi &amp; Kerja Tim</h3>
+                    <span class="skill-cat">Soft Skills</span>
+                  </div>
+                </div>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Tingkat keahlian Komunikasi &amp; Kerja Tim">
+                <div class="skill-fill" data-level="90"></div>
+              </div>
+              <p class="skill-desc">Presentasi ide desain, menerima feedback konstruktif, dan manajemen waktu.</p>
+            </article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="projek">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-kicker">04 · Portofolio Projek</span>
+            <h2 class="section-title">Karya Pengembangan</h2>
+            <p class="section-subtitle">Beberapa aplikasi web, mobile, dan sistem informasi yang telah saya rancang dan kembangkan.</p>
+          </div>
+        </div>
+        <div class="filter-bar reveal" id="projects-filter" role="group" aria-label="Filter kategori projek">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Semua</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web App</button>
+            <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile App</button>
+            <button type="button" class="filter-btn" data-filter="system" aria-pressed="false">Sistem Informasi</button>
+        </div>
+        <div class="projects-grid">
+            <article class="project-card reveal" data-category="web">
+              <div class="project-thumb">
+                <img src="assets/img/project-campus-app.jpg" alt="Tampilan projek Campus Portal Dashboard" loading="lazy" decoding="async">
+                <span class="project-cat-badge">Web App</span>
+              </div>
+              <div class="project-body">
+                <div class="project-title-row">
+                  <h3 class="project-title">Campus Portal Dashboard</h3>
+                  <span class="project-year">2026</span>
+                </div>
+                <p class="project-summary">Dashboard akademik terpadu untuk jadwal kuliah, tugas, progres SKS, dan pengumuman kampus.</p>
+                <div class="project-tech"><span class="tag">PHP</span><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">MySQL</span></div>
+                <div class="project-footer">
+                  <button type="button" class="card-link-btn" data-project-json="{&quot;title&quot;:&quot;Campus Portal Dashboard&quot;,&quot;year&quot;:&quot;2026&quot;,&quot;category&quot;:&quot;web&quot;,&quot;categoryLabel&quot;:&quot;Web App&quot;,&quot;image&quot;:&quot;assets/img/project-campus-app.jpg&quot;,&quot;summary&quot;:&quot;Dashboard akademik terpadu untuk jadwal kuliah, tugas, progres SKS, dan pengumuman kampus.&quot;,&quot;fullDesc&quot;:&quot;Platform web responsif yang membantu mahasiswa memantau jadwal harian, tenggat tugas, serta ringkasan nilai dalam satu layar yang rapi dan bebas distraksi.&quot;,&quot;role&quot;:&quot;UI/UX Designer &amp; Front-end Developer&quot;,&quot;tech&quot;:[&quot;PHP&quot;,&quot;HTML/CSS&quot;,&quot;JavaScript&quot;,&quot;MySQL&quot;],&quot;challenge&quot;:&quot;Menyederhanakan navigasi akademik yang sebelumnya tersebar di banyak menu menjadi alur yang bisa dipahami dalam sekali lihat.&quot;,&quot;result&quot;:&quot;Waktu pencarian jadwal &amp; tugas turun signifikan saat uji coba kepada 25 mahasiswa.&quot;,&quot;demoUrl&quot;:&quot;#&quot;,&quot;repoUrl&quot;:&quot;#&quot;}">
+                    <span>Detail Studi Kasus</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="project-card reveal" data-category="mobile">
+              <div class="project-thumb">
+                <img src="assets/img/project-umkm-commerce.jpg" alt="Tampilan projek Kopi Nusantara — App UMKM" loading="lazy" decoding="async">
+                <span class="project-cat-badge">Mobile App</span>
+              </div>
+              <div class="project-body">
+                <div class="project-title-row">
+                  <h3 class="project-title">Kopi Nusantara — App UMKM</h3>
+                  <span class="project-year">2025</span>
+                </div>
+                <p class="project-summary">Aplikasi e-commerce mobile untuk memasarkan biji kopi lokal Gayo dan Toraja dengan checkout cepat.</p>
+                <div class="project-tech"><span class="tag">Figma</span><span class="tag">Interactive Prototype</span><span class="tag">Design System</span></div>
+                <div class="project-footer">
+                  <button type="button" class="card-link-btn" data-project-json="{&quot;title&quot;:&quot;Kopi Nusantara — App UMKM&quot;,&quot;year&quot;:&quot;2025&quot;,&quot;category&quot;:&quot;mobile&quot;,&quot;categoryLabel&quot;:&quot;Mobile App&quot;,&quot;image&quot;:&quot;assets/img/project-umkm-commerce.jpg&quot;,&quot;summary&quot;:&quot;Aplikasi e-commerce mobile untuk memasarkan biji kopi lokal Gayo dan Toraja dengan checkout cepat.&quot;,&quot;fullDesc&quot;:&quot;Konsep &amp; prototipe aplikasi belanja kopi lokal dengan penekanan pada fotografi produk, pemilihan tingkat sangrai (roast level), dan alur pembayaran satu tangan di ponsel.&quot;,&quot;role&quot;:&quot;Product Designer &amp; Prototyper&quot;,&quot;tech&quot;:[&quot;Figma&quot;,&quot;Interactive Prototype&quot;,&quot;Design System&quot;],&quot;challenge&quot;:&quot;Menjaga tampilan katalog tetap ringan dan terasa hangat tanpa membuat informasi spesifikasi kopi terasa penuh.&quot;,&quot;result&quot;:&quot;Skor usability testing mencapai 91% kemudahan navigasi oleh pengguna baru.&quot;,&quot;demoUrl&quot;:&quot;#&quot;,&quot;repoUrl&quot;:&quot;#&quot;}">
+                    <span>Detail Studi Kasus</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="project-card reveal" data-category="system">
+              <div class="project-thumb">
+                <img src="assets/img/project-finance-tracker.jpg" alt="Tampilan projek FinTrack — Analitik Keuangan" loading="lazy" decoding="async">
+                <span class="project-cat-badge">Sistem Informasi</span>
+              </div>
+              <div class="project-body">
+                <div class="project-title-row">
+                  <h3 class="project-title">FinTrack — Analitik Keuangan</h3>
+                  <span class="project-year">2025</span>
+                </div>
+                <p class="project-summary">Sistem pencatatan pemasukan, pengeluaran, dan visualisasi anggaran bulanan bagi mahasiswa.</p>
+                <div class="project-tech"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">CSS Grid</span><span class="tag">JavaScript</span></div>
+                <div class="project-footer">
+                  <button type="button" class="card-link-btn" data-project-json="{&quot;title&quot;:&quot;FinTrack — Analitik Keuangan&quot;,&quot;year&quot;:&quot;2025&quot;,&quot;category&quot;:&quot;system&quot;,&quot;categoryLabel&quot;:&quot;Sistem Informasi&quot;,&quot;image&quot;:&quot;assets/img/project-finance-tracker.jpg&quot;,&quot;summary&quot;:&quot;Sistem pencatatan pemasukan, pengeluaran, dan visualisasi anggaran bulanan bagi mahasiswa.&quot;,&quot;fullDesc&quot;:&quot;Aplikasi pencatat keuangan pribadi berbasis web dengan grafik interaktif, kategori pengeluaran otomatis, dan pengingat batas anggaran bulanan.&quot;,&quot;role&quot;:&quot;Full-stack Developer (Web)&quot;,&quot;tech&quot;:[&quot;PHP&quot;,&quot;MySQL&quot;,&quot;CSS Grid&quot;,&quot;JavaScript&quot;],&quot;challenge&quot;:&quot;Merancang input transaksi yang sangat cepat agar pengguna betah mencatat pengeluaran harian di ponsel.&quot;,&quot;result&quot;:&quot;Digunakan sebagai tugas besar mata kuliah Rekayasa Perangkat Lunak dengan predikat A.&quot;,&quot;demoUrl&quot;:&quot;#&quot;,&quot;repoUrl&quot;:&quot;#&quot;}">
+                    <span>Detail Studi Kasus</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt" id="desain">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-kicker">05 · Portofolio Design</span>
+            <h2 class="section-title">Galeri Visual &amp; UI/UX</h2>
+            <p class="section-subtitle">Klik kartu desain mana saja untuk melihat pratinjau ukuran penuh beserta informasi tools dan konteks projeknya.</p>
+          </div>
+        </div>
+        <div class="filter-bar reveal" id="designs-filter" role="group" aria-label="Filter kategori desain">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Semua</button>
+            <button type="button" class="filter-btn" data-filter="uiux" aria-pressed="false">UI/UX Design</button>
+            <button type="button" class="filter-btn" data-filter="branding" aria-pressed="false">Branding</button>
+            <button type="button" class="filter-btn" data-filter="poster" aria-pressed="false">Poster &amp; Sosmed</button>
+        </div>
+        <div class="design-grid">
+            <button type="button" class="design-card reveal" data-category="uiux" data-design-json="{&quot;title&quot;:&quot;NusantaraGo — Mobile Travel UI&quot;,&quot;year&quot;:&quot;2026&quot;,&quot;category&quot;:&quot;uiux&quot;,&quot;categoryLabel&quot;:&quot;UI/UX Design&quot;,&quot;image&quot;:&quot;assets/img/design-mobile-ui.svg&quot;,&quot;tools&quot;:&quot;Figma, Prototyping, Auto Layout&quot;,&quot;client&quot;:&quot;Studi Kasus Eksplorasi Pribadi&quot;,&quot;deliverables&quot;:&quot;24+ layar mobile, komponen design system, &amp; prototipe interaktif&quot;,&quot;desc&quot;:&quot;Eksplorasi antarmuka aplikasi pemesanan destinasi wisata lokal dengan navigasi bottom-bar ramah jempol, hierarki foto yang kuat, dan pemilihan warna cobalt yang menenangkan.&quot;,&quot;behanceUrl&quot;:&quot;#&quot;}" aria-label="Lihat detail desain NusantaraGo — Mobile Travel UI">
+              <div class="design-media">
+                <img src="assets/img/design-mobile-ui.svg" alt="Desain NusantaraGo — Mobile Travel UI" loading="lazy" decoding="async">
+                <span class="design-zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                  <span>Perbesar</span>
+                </span>
+              </div>
+              <div class="design-info">
+                <div class="design-meta"><span>UI/UX Design</span><span>2026</span></div>
+                <h3 class="design-title">NusantaraGo — Mobile Travel UI</h3>
+                <p class="design-tools">Figma, Prototyping, Auto Layout</p>
+              </div>
+            </button>
+            <button type="button" class="design-card reveal" data-category="branding" data-design-json="{&quot;title&quot;:&quot;Atelier Karsa — Identitas Brand&quot;,&quot;year&quot;:&quot;2025&quot;,&quot;category&quot;:&quot;branding&quot;,&quot;categoryLabel&quot;:&quot;Branding&quot;,&quot;image&quot;:&quot;assets/img/design-brand-identity.svg&quot;,&quot;tools&quot;:&quot;Adobe Illustrator, Figma, Photoshop&quot;,&quot;client&quot;:&quot;Projek Branding Studio Kreatif&quot;,&quot;deliverables&quot;:&quot;Logo monogram, kartu nama, tote bag, kemasan gelas, &amp; panduan warna&quot;,&quot;desc&quot;:&quot;Sistem identitas visual minimalis yang memadukan monogram geometris tegas, warna deep cobalt dan charcoal, serta kertas bertekstur hangat agar tampil elegan di media cetak maupun digital.&quot;,&quot;behanceUrl&quot;:&quot;#&quot;}" aria-label="Lihat detail desain Atelier Karsa — Identitas Brand">
+              <div class="design-media">
+                <img src="assets/img/design-brand-identity.svg" alt="Desain Atelier Karsa — Identitas Brand" loading="lazy" decoding="async">
+                <span class="design-zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                  <span>Perbesar</span>
+                </span>
+              </div>
+              <div class="design-info">
+                <div class="design-meta"><span>Branding</span><span>2025</span></div>
+                <h3 class="design-title">Atelier Karsa — Identitas Brand</h3>
+                <p class="design-tools">Adobe Illustrator, Figma, Photoshop</p>
+              </div>
+            </button>
+            <button type="button" class="design-card reveal" data-category="poster" data-design-json="{&quot;title&quot;:&quot;Seri Poster Swiss Tech Expo&quot;,&quot;year&quot;:&quot;2025&quot;,&quot;category&quot;:&quot;poster&quot;,&quot;categoryLabel&quot;:&quot;Poster &amp; Sosmed&quot;,&quot;image&quot;:&quot;assets/img/design-editorial-poster.svg&quot;,&quot;tools&quot;:&quot;Figma, Adobe Illustrator&quot;,&quot;client&quot;:&quot;Festival Teknologi &amp; Kreatif Kampus&quot;,&quot;deliverables&quot;:&quot;Poster cetak A2, template Instagram carousel, &amp; banner web&quot;,&quot;desc&quot;:&quot;Eksperimen komposisi Swiss grid dengan bentuk geometris melingkar, ruang negatif yang lega, serta kontras tipografi tinggi untuk menyampaikan informasi acara secara cepat dan modern.&quot;,&quot;behanceUrl&quot;:&quot;#&quot;}" aria-label="Lihat detail desain Seri Poster Swiss Tech Expo">
+              <div class="design-media">
+                <img src="assets/img/design-editorial-poster.svg" alt="Desain Seri Poster Swiss Tech Expo" loading="lazy" decoding="async">
+                <span class="design-zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                  <span>Perbesar</span>
+                </span>
+              </div>
+              <div class="design-info">
+                <div class="design-meta"><span>Poster &amp; Sosmed</span><span>2025</span></div>
+                <h3 class="design-title">Seri Poster Swiss Tech Expo</h3>
+                <p class="design-tools">Figma, Adobe Illustrator</p>
+              </div>
+            </button>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">06 · Sosial Media &amp; Kontak</span>
+          <h2 class="section-title">Mari Terhubung</h2>
+          <p class="section-subtitle">Tertarik berdiskusi tentang projek, desain UI/UX, atau kolaborasi organisasi? Hubungi saya melalui platform berikut.</p>
+        </div>
+        <div class="contact-layout">
+          <div class="reveal">
+            <div class="social-grid">
+                <a href="https://www.instagram.com/banuarta.fn/" target="_blank" rel="noopener noreferrer" class="social-card">
+                  <div class="social-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></div>
+                  <div class="social-card-body">
+                    <div class="social-card-platform">Instagram</div>
+                    <div class="social-card-handle">@banuarta.fn</div>
+                  </div>
+                  <svg class="social-card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/ardianbanuartafrizi" target="_blank" rel="noopener noreferrer" class="social-card">
+                  <div class="social-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg></div>
+                  <div class="social-card-body">
+                    <div class="social-card-platform">LinkedIn</div>
+                    <div class="social-card-handle">in/ardianbanuartafrizi</div>
+                  </div>
+                  <svg class="social-card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+                <a href="https://github.com/ArdianBanuartaFrizi" target="_blank" rel="noopener noreferrer" class="social-card">
+                  <div class="social-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.5 1.4-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-6 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
+                  <div class="social-card-body">
+                    <div class="social-card-platform">GitHub</div>
+                    <div class="social-card-handle">github.com/ArdianBanuartaFrizi</div>
+                  </div>
+                  <svg class="social-card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+                <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="social-card">
+                  <div class="social-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.56 3.69c4.2 5.2 6.8 9.9 8.2 16.5M3.6 11.4c5.8.1 10.6-1 15.1-4.8M20.9 14.1c-4.7-1.1-9.4.3-13.5 5.1"/></svg></div>
+                  <div class="social-card-body">
+                    <div class="social-card-platform">Dribbble</div>
+                    <div class="social-card-handle">dribbble.com/banuarta</div>
+                  </div>
+                  <svg class="social-card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+                <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="social-card">
+                  <div class="social-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9.5 8.8c.2-.5.6-.6 1-.5l1.1.5c.3.2.5.6.3 1l-.4.8c.6 1.1 1.6 2.1 2.7 2.7l.8-.4c.4-.2.8 0 1 .3l.5 1.1c.1.4 0 .8-.5 1-.9.4-2.1.4-3.3-.2a9.6 9.6 0 0 1-3.4-3.4c-.6-1.2-.6-2.4-.2-3.3Z"/></svg></div>
+                  <div class="social-card-body">
+                    <div class="social-card-platform">WhatsApp</div>
+                    <div class="social-card-handle">+62 812-3456-7890</div>
+                  </div>
+                  <svg class="social-card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+            </div>
+            <div class="email-copy-card">
+              <div>
+                <div class="email-copy-label">EMAIL LANGSUNG</div>
+                <div class="email-copy-value">banuarta@gmail.com</div>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn" data-email="banuarta@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span>Salin Email</span>
+              </button>
+            </div>
+          </div>
+          <div class="contact-form-card reveal">
+            <h3 class="form-title">Kirim Pesan Cepat</h3>
+            <p class="form-subtitle">Form ini akan membuka draf email siap kirim ke alamat email saya.</p>
+            <form id="contact-form" data-email="banuarta@gmail.com">
+              <div class="form-group">
+                <label for="sender-name" class="form-label">Nama Lengkap</label>
+                <input type="text" id="sender-name" name="name" class="form-input" placeholder="Masukkan nama Anda" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="sender-email" class="form-label">Email Anda</label>
+                <input type="email" id="sender-email" name="email" class="form-input" placeholder="nama@email.com" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="sender-message" class="form-label">Pesan</label>
+                <textarea id="sender-message" name="message" class="form-textarea" placeholder="Ceritakan singkat tentang projek atau keperluan Anda..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <span>Kirim Pesan</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 <strong>Banuarta</strong>. Dibuat dengan fokus UI/UX responsif.</div>
+      <div class="mono" style="font-size: 0.78rem;">Android · iOS · iPadOS · macOS · Windows</div>
+    </div>
+  </footer>
+  <button type="button" class="back-to-top" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+  <div class="modal-overlay" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Tutup jendela detail">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="modal-media" id="modal-media-wrap"><img id="modal-img" src="" alt=""></div>
+      <div class="modal-content">
+        <div class="modal-badges" id="modal-badges"></div>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-details-grid" id="modal-details-grid"></div>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
